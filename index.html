@@ -615,6 +615,9 @@ button:active,.chip:active,.mini:active,.xb:active{transform:scale(.96)}
 
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 <main id="app"></main>
@@ -1182,5 +1185,6 @@ d.innerHTML='<div class="card" role="alertdialog" aria-modal="true" style="backg
 d.querySelector('p').textContent=text;d.onclick=function(e){var v=e.target.dataset.v;if(v!==undefined){d.remove();ok(!!v)}};document.body.appendChild(d)})}
 function ask(t){return dlg(t,true)} function say(t){dlg(t,false)}
 </script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
 </body>
 </html>
